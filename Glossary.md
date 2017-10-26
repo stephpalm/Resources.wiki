@@ -33,3 +33,13 @@ Drip Campaigns
 
 **Field Sales**
 
+**Acquisition Marketing**
+
+**Marketing Ops**
+
+**UX Strategy**
+
+**Back-end**
+
+*Front-end**
+
