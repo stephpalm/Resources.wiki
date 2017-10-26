@@ -8,8 +8,7 @@ Street Address
 City, State, Postal Code
 
 IOC
-Street Address
-City, State, Postal Code
+Initial Coin Offering
 
 IPO
 Street Address
