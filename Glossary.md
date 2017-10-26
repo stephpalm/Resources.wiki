@@ -25,3 +25,11 @@ Network Effects
 
 Drip Campaigns
 
+**Product Marketing**
+
+**Corporate Marketing**
+
+**Brand Strategy**
+
+**Field Sales**
+
