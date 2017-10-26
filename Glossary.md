@@ -64,3 +64,7 @@ What goes into planning, designing, and building a website
 **Churn**
 
 **Recurring revenue**
+
+**Design System**
+http://danellebailey.com/design-blog/2016/9/15/what-is-a-design-system
+https://blog.prototypr.io/design-system-ac88c6740f53
