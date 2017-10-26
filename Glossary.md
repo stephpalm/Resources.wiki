@@ -3,11 +3,9 @@ Cohort Analysis
 
 Use: Cohort analysis lets you truly understand your customer acquisition cost and your lifetime value math in the context of particular channels and post-acquisition performance (SL p 91)
 
-Demand Waterfall (demand generation waterfall)
-Street Address
-City, State, Postal Code
+**Demand Waterfall** *(demand generation waterfall)*
 
-IOC
+**IOC**
 Initial Coin Offering
 
 IPO
@@ -24,4 +22,6 @@ SQL
 SAL
 
 Network Effects
+
+Drip Campaigns
 
