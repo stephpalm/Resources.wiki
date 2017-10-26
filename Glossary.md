@@ -58,3 +58,9 @@ What goes into planning, designing, and building a website
 **Logotype**
 
 >That a logo needs to have a primary version, secondary version and ultimately work toward the goal of an icon, or an ownable logotype - Laura
+
+**CMRR**
+
+**Churn**
+
+**Recurring revenue**
