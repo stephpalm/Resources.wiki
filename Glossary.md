@@ -55,3 +55,4 @@ What goes into planning, designing, and building a website
 
 **Topline differences between print and digital**
 
+**Logotype**
