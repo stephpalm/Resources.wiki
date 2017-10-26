@@ -45,3 +45,13 @@ Drip Campaigns
 
 **Content Marketing**
 
+**Brand Guidelines**
+What do they encompass?
+
+**Effort and Timing**
+What goes into planning, designing, and building a website
+
+**CMYK vs RGB vs 300ppi vs 72dpi**
+
+**Topline differences between print and digital**
+
