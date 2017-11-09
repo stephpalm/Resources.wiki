@@ -1,0 +1,1 @@
+https://medium.com/@sariazout/from-product-market-fit-to-language-market-fit-a-new-brand-storytelling-framework-7e0a58b20295?_hsenc=p2ANqtz-9-AlAnYiLzbkHf9fws2hYo7QD2XhMSxis6vAADLTi0ngYbUuz71uk7L8yCrWslFXDLdAF5Lr5Gl4lDle2zs9kBqzgOcsvq9fG6lfqcD3N9465lw5Q&_hsmi=58136760
